@@ -17,7 +17,6 @@ const eslintConfig = defineConfig([
     // /go/<campaign> is a route handler that redirects to another origin, so the lander buttons
     // must be plain anchors: client routing and prefetch would fetch the redirect as a page.
     files: [
-      "src/components/two-week-trial/**",
       "src/components/try-free/**",
       "src/components/free-trial/**",
     ],
